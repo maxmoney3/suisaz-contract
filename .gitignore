@@ -1,0 +1,11 @@
+# Move build artifacts
+build/
+
+# Sui local artifacts
+Move.lock
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
+*.swp

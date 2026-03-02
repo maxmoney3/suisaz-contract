@@ -1,0 +1,12 @@
+{
+  "name": "SUISAZ",
+  "symbol": "SAZ",
+  "description": "SUISAZ (SAZ) is a fixed-supply digital asset deployed on the Sui blockchain. The total supply is permanently capped at 1,000,000,000 SAZ with no minting or burning functionality. Designed as a transparent and utility-driven ecosystem token within the Sui network.",
+  "image": "https://suisaz.com/logo.png",
+  "icon_url": "https://suisaz.com/logo.png",
+  "external_url": "https://suisaz.com",
+  "decimals": 6,
+  "total_supply": "1000000000",
+  "blockchain": "Sui",
+  "supply_type": "Fixed"
+}
